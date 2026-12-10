@@ -8,6 +8,6 @@ Gemini,3,2026/12/10/20:45,auto,on,free,USA,results/raw_chat/gemini-r3.md
 DeepSeek,1,2026/12/10/20:50,deepseek-4.1-flash(深度思考),on,free,China,results/raw_chat/deepseek-r1.md
 DeepSeek,2,2026/12/10/20:52,deepseek-4.1-flash(深度思考),on,free,China,results/raw_chat/deepseek-r2.md
 DeepSeek,3,2026/12/10/20:58,deepseek-4.1-flash(深度思考),on,free,China,results/raw_chat/deepseek-r3.md
-Qwen,1,2026/12/10/21:06,auto(),on,free,China,results/raw_chat/qwen-r1.md
-Qwen,2,2026/12/10/21:,auto,on,free,China,results/raw_chat/qwen-r2.md
-Qwen,3,2026/12/10/21:,auto,on,free,China,results/raw_chat/qwen-r3.md
+Qwen,1,2026/12/10/21:06,auto(思考研究),on,free,China,results/raw_chat/qwen-r1.md
+Qwen,2,2026/12/10/21:08,auto(思考研究),on,free,China,results/raw_chat/qwen-r2.md
+Qwen,3,2026/12/10/21:12,auto(思考研究),on,free,China,results/raw_chat/qwen-r3.md
