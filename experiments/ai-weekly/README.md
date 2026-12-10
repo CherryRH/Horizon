@@ -89,7 +89,8 @@ For each product and repeat:
 2. Paste it once, with web search on.
 3. Do not ask follow-up questions.
 4. Save the raw answer as `results/raw-chat/<product>-r<repeat>.md`.
-5. Fill `chat_run_template.md` (or a copy) and take a screenshot.
+5. Fill the matching row in `chat_runs.csv` (or use `chat_run_template.md`) and
+   take a screenshot.
 6. Verify every URL; mark dead/redirected links in the coding sheet.
 
 Do not automate scraping the web products; manual collection respects their terms
