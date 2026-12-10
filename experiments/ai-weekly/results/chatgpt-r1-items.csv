@@ -1,0 +1,11 @@
+rank,title,date,primary_url,publisher,all_urls
+1,OpenAI 与 Anthropic 披露 AI 研究发现的互联网密码学弱点,2026-12-05,https://openai.com/index/joint-statement-recent-advances-cryptography/,openai.com,https://openai.com/index/joint-statement-recent-advances-cryptography/ | https://www.anthropic.com/news | https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+2,OpenAI 展示利用 Codex 和 AI 模型协同处理重大软件漏洞,2026-12-08,https://openai.com/index/vulnerability-response-with-ai/,openai.com,https://openai.com/index/vulnerability-response-with-ai/ | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748
+3,阿里巴巴发布 Qwen4-35B-A3B，支持百万 Token 上下文,2026-12-04,https://huggingface.co/blog/qwen4,huggingface.co,https://huggingface.co/blog/qwen4 | https://huggingface.co/Qwen
+4,MiniMax 发布 M4：2.74 万亿参数多模态模型,2026-12-04,https://www.minimax.io/blog/m4,minimax.io,https://www.minimax.io/blog/m4 | https://ir.minimax.io/news-events/new-releases
+5,富士通发布 Kozuchi PHOTON，宣称 Transformer 推理最高提速 10 倍,2026-12-04,https://global.fujitsu/en-global/pr/news/2026/12/04-02?hl=en-US,global.fujitsu,https://global.fujitsu/en-global/pr/news/2026/12/04-02?hl=en-US | https://global.fujitsu/ja-JP/pr/news/2026/12/04-02
+6,Google 发布 Nano Banana 3，强化 AI 图像精准编辑能力,2026-12-08,https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/,blog.google,https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ | https://deepmind.google/models/model-cards/nano-banana-3/
+7,富士通推出 Physical OS V1.0，推进多机器人协作的 Physical AI,2026-12-09,https://global.fujitsu/en-global/pr/news/2026/12/09-01,global.fujitsu,https://global.fujitsu/en-global/pr/news/2026/12/09-01
+8,Ai2 发布 Vernier：将天气预报分辨率提升至 100 米级,2026-12-07,https://allenai.org/blog/weather-downscaling,allenai.org,https://allenai.org/blog/weather-downscaling | https://arxiv.org/abs/
+9,OpenAI 发布 AI 能耗与水资源消耗研究报告,2026-12-09,https://openai.com/index/how-much-water-and-electricity-does-ai-use/,openai.com,https://openai.com/index/how-much-water-and-electricity-does-ai-use/ | https://cdn.openai.com/
+10,Ai2 发布 SPECTER3，改进科研论文与专利检索,2026-12-08,https://allenai.org/blog/specter3,allenai.org,https://allenai.org/blog/specter3 | https://huggingface.co/allenai
