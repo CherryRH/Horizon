@@ -75,7 +75,7 @@ Only a small set of events appears across most products. Approximate examples:
 | Qwen4-35B-A3B | ✓ | ✓ | ✓ | — | — |
 | Google Nano Banana 3 | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Microsoft AI safety plan | — | ✓ | ✓ | ✓ | — |
-| Google Gemini enterprise agent | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Google Gemini enterprise agent | ✓ | ✓ | — | ✓ | ✓ |
 | Nvidia financial/security crisis | — | ✓ | — | ✓ | — |
 | US AI legislation / NDAA | — | ✓ | ✓ | ✓ | — |
 | Samsung/Modexus | — | ✓ | — | — | — |
@@ -84,7 +84,7 @@ Only a small set of events appears across most products. Approximate examples:
 | Fujitsu PHOTON / Physical OS | ✓ | — | — | — | — |
 | AMD/Robotec | — | ✓ | ✓ | — | — |
 | Meta Muse | — | ✓ | — | ✓ | — |
-| China Telecom / Xiaomi / Ling | — | ✓ | ✓ | — | ✓ |
+| China Telecom / Xiaomi / Ling | — | ✓ | — | — | ✓ |
 | CAICT benchmark | — | — | — | ✓ | — |
 | China economic work conference | — | — | — | ✓ | — |
 | Anthropic crypto usage policy | — | ✓ | — | ✓ | — |
