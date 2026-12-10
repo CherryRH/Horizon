@@ -44,13 +44,20 @@ For each item:
    primary source. Mark `unknown` instead of guessing.
 6. **notes**: one line on why an item is partial/no or a near-duplicate.
 
-## 4. Two-coder reliability
+## 4. Single-coder protocol (course fallback)
 
-- Two people code independently.
-- Compute Cohen's kappa for `event_id`, `in_window`, and `factual`.
-- Adjudicate disagreements; record the final label.
-- A kappa around 0.6+ is a reasonable pilot target; below that, clarify the
-  rubric and recode a sample.
+A second coder is useful but not required for this course pilot. If only one
+person is available:
+
+- Code the 20-item blinded sample in one pass.
+- Wait at least 30 minutes, then re-code 5 randomly selected items without
+  looking at the first labels; report the agreement informally.
+- Record every `unknown` instead of guessing.
+- State explicitly in the report: "single coder; no inter-rater kappa".
+- Do not present the result as an inter-rater-validated study.
+
+If a second coder becomes available later, use the same sheet and compute Cohen's
+kappa for `event_id`, `in_window`, and `factual`.
 
 ## 5. Compute final metrics
 
@@ -67,10 +74,10 @@ A full 118-item double-code is expensive. A defensible pilot is:
 
 - 10 reference events
 - 5 items per product × 4 products = 20 items
-- two coders
-- adjudication of disagreements
-- report kappa and the resulting coverage/precision with explicit small-sample
-  caveats
+- one coder (acceptable course fallback)
+- optional 5-item re-check after a break
+- report the resulting coverage/precision with explicit small-sample and
+  single-coder caveats
 
 The remaining items can be machine-prefilled and spot-checked. Do not present
 the keyword metrics as final without this pass.

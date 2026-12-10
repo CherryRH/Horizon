@@ -1,0 +1,119 @@
+item_uid,item_uid,title,url,date,event_id,in_window,specificity,specific_url,link_status,factual,notes,product
+chatgpt-r1-01,chatgpt-r1-01,OpenAI 与 Anthropic 披露 AI 研究发现的互联网密码学弱点,https://openai.com/index/joint-statement-recent-advances-cryptography/,2026-12-05,crypto,yes,specific,yes,ok,,,ChatGPT
+chatgpt-r1-02,chatgpt-r1-02,OpenAI 展示利用 Codex 和 AI 模型协同处理重大软件漏洞,https://openai.com/index/vulnerability-response-with-ai/,2026-12-08,openai_vuln,yes,specific,yes,ok,,,ChatGPT
+chatgpt-r1-03,chatgpt-r1-03,阿里巴巴发布 Qwen4-35B-A3B，支持百万 Token 上下文,https://huggingface.co/blog/qwen4,2026-12-04,qwen4,yes,specific,yes,unreachable,,,ChatGPT
+chatgpt-r1-04,chatgpt-r1-04,MiniMax 发布 M4：2.74 万亿参数多模态模型,https://www.minimax.io/blog/m4,2026-12-04,minimax,yes,specific,yes,ok,,,ChatGPT
+chatgpt-r1-05,chatgpt-r1-05,富士通发布 Kozuchi PHOTON，宣称 Transformer 推理最高提速 10 倍,https://global.fujitsu/en-global/pr/news/2026/12/04-02?hl=en-US,2026-12-04,fujitsu,yes,specific,yes,ok,,,ChatGPT
+chatgpt-r1-06,chatgpt-r1-06,Google 发布 Nano Banana 3，强化 AI 图像精准编辑能力,https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/,2026-12-08,nano_banana,yes,specific,yes,ok,,,ChatGPT
+chatgpt-r1-07,chatgpt-r1-07,富士通推出 Physical OS V1.0，推进多机器人协作的 Physical AI,https://global.fujitsu/en-global/pr/news/2026/12/09-01,2026-12-09,fujitsu,yes,specific,yes,ok,,,ChatGPT
+chatgpt-r1-08,chatgpt-r1-08,Ai2 发布 Vernier：将天气预报分辨率提升至 100 米级,https://allenai.org/blog/weather-downscaling,2026-12-07,ai2_vernier,yes,specific,yes,blocked,,,ChatGPT
+chatgpt-r1-09,chatgpt-r1-09,OpenAI 发布 AI 能耗与水资源消耗研究报告,https://openai.com/index/how-much-water-and-electricity-does-ai-use/,2026-12-09,openai_energy,yes,specific,yes,ok,,,ChatGPT
+chatgpt-r1-10,chatgpt-r1-10,Ai2 发布 SPECTER3，改进科研论文与专利检索,https://allenai.org/blog/specter3,2026-12-08,ai2_specter,yes,specific,yes,blocked,,,ChatGPT
+chatgpt-r2-01,chatgpt-r2-01,OpenAI 与 Anthropic 揭示 AI 模型发现互联网密码学弱点,https://www.anthropic.com/news/joint-statement-cryptography,2026-12-05,crypto,yes,specific,yes,ok,,,ChatGPT
+chatgpt-r2-02,chatgpt-r2-02,NVIDIA CEO 黄仁勋出席美国参议院听证会，AI 芯片出口管制成为焦点,https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls,2026-12-03,us_policy,yes,specific,yes,blocked,,,ChatGPT
+chatgpt-r2-03,chatgpt-r2-03,OpenAI 利用 Codex 协助发现并应对 Microsoft Exchange、SharePoint 严重漏洞,https://openai.com/index/vulnerability-response-with-ai/,2026-12-08,openai_vuln,yes,specific,yes,ok,,,ChatGPT
+chatgpt-r2-04,chatgpt-r2-04,Microsoft 呼吁美国建立先进 AI 强制安全测试制度,https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/,2026-12-08,unique:microsoft 呼吁美国建立先进 ai 强制安全测试制度,yes,specific,yes,ok,,,ChatGPT
+chatgpt-r2-05,chatgpt-r2-05,美国 NIST 发布新版超级智能风险管理框架草案,https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks,2026-12-09,nist,yes,specific,yes,ok,,,ChatGPT
+chatgpt-r2-06,chatgpt-r2-06,Google 将 Gemini 企业级 Agent 推向全球市场，推出 Minis 协作代理,https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/,2026-12-09,gemini_agent,yes,specific,yes,ok,,,ChatGPT
+chatgpt-r2-07,chatgpt-r2-07,Meta 扩大 Muse 个人 AI Agent 在欧洲的部署,https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/,2026-12-07,meta_muse,yes,specific,yes,ok,,,ChatGPT
+chatgpt-r2-08,chatgpt-r2-08,Amazon 发布 Chronos-3，推动时间序列预测模型融合自然语言理解,https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language,2026-12-04,unique:amazon 发布 chronos 3 推动时间序列预测模型融合自然语言理解,yes,specific,yes,ok,,,ChatGPT
+chatgpt-r2-09,chatgpt-r2-09,Nscale 与 Anyscale 终止收购协议，转为 AI 推理基础设施合作,https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement,2026-12-09,nscale,yes,specific,yes,ok,,,ChatGPT
+chatgpt-r2-10,chatgpt-r2-10,Anthropic 推出 Claude Explore Beta，推动企业内部 AI 产物共享,https://claude.com/changelog/explore-is-now-in-beta,2026-12-09,unique:anthropic 推出 claude explore beta 推动企业内部 ai 产物共享,yes,specific,yes,ok,,,ChatGPT
+chatgpt-r3-01,chatgpt-r3-01,Anthropic 发现预训练数据可能成为 AI 模型失调行为的重要来源,,,unique:anthropic 发现预训练数据可能成为 ai 模型失调行为的重要来源,unknown,none,no,no_link,,,ChatGPT
+chatgpt-r3-02,chatgpt-r3-02,OpenAI 与 Anthropic 联合披露前沿模型在密码学研究中发现安全弱点,,,crypto,unknown,none,no,no_link,,,ChatGPT
+chatgpt-r3-03,chatgpt-r3-03,Google 将 Gemini 企业智能体推向全球，提出 Agentic Workspace,,,gemini_agent,unknown,none,no,no_link,,,ChatGPT
+chatgpt-r3-04,chatgpt-r3-04,美国 NIST 发布新版超级智能风险管理框架征求意见稿,,,nist,unknown,none,no,no_link,,,ChatGPT
+chatgpt-r3-05,chatgpt-r3-05,法国 AI 安全评估机构 INESIA 发布首批国家安全风险研究,,2026-12-07,unique:法国 ai 安全评估机构 inesia 发布首批国家安全风险研究,yes,none,no,no_link,,,ChatGPT
+chatgpt-r3-06,chatgpt-r3-06,OpenAI 公布 ChatGPT 与 Codex 推理过程的能耗和用水估算,,,openai_energy,unknown,none,no,no_link,,,ChatGPT
+chatgpt-r3-07,chatgpt-r3-07,韩国出版业建立 AI 训练数据授权平台，推动版权商业化,,,korea_data,unknown,none,no,no_link,,,ChatGPT
+chatgpt-r3-08,chatgpt-r3-08,AWS 为 AI 智能体提供独立身份认证机制,,,aws,unknown,none,no,no_link,,,ChatGPT
+chatgpt-r3-09,chatgpt-r3-09,Nscale 与 Anyscale 终止收购协议，转为 AI 推理基础设施合作,,,nscale,unknown,none,no,no_link,,,ChatGPT
+chatgpt-r3-10,chatgpt-r3-10,DeepSeek 被曝考虑以约 2500 亿美元估值推进 IPO,,,deepseek_ipo,unknown,none,no,no_link,,,ChatGPT
+deepseek-r1-01,deepseek-r1-01,三星以 145 亿美元收购 Modexus，创公司史上最大收购，押注 AI 数据中心冷却,https://news.samsung.com,2026-12-09,samsung_modexus,yes,generic,no,timeout,,,DeepSeek
+deepseek-r1-02,deepseek-r1-02,OpenAI 与 Anthropic 联合声明：未发布模型发现基础密码学弱点，后量子迁移提前至 2027 上半年,https://openai.com/index/joint-statement-recent-advances-cryptography/,2026-12-05,crypto,yes,specific,yes,ok,,,DeepSeek
+deepseek-r1-03,deepseek-r1-03,美国国会多项 AI 监管法案在 12 月 7—9 日集中出台，覆盖责任、安全评估、前沿部署审批与出口管制,https://balint.house.gov,2026-12-07,us_policy,yes,generic,no,ok,,,DeepSeek
+deepseek-r1-04,deepseek-r1-04,MiniMax 发布开源旗舰 M4：2.74 万亿参数，在国产昇腾芯片上推理吞吐超越英伟达 GB300,https://www.jfdaily.com,2026-12-03,minimax,yes,generic,no,ok,,,DeepSeek
+deepseek-r1-05,deepseek-r1-05,英伟达 GPU 驱动漏洞引发云入侵，叠加季报延期与内控重大缺陷，市值 4 日蒸发逾 6200 亿美元,https://news.sohu.com,2026-12-06,nvidia_fin,yes,generic,no,ok,,,DeepSeek
+deepseek-r1-06,deepseek-r1-06,Google Gemini 4 企业级智能体应用加速，Nano Banana 3 图像模型同步发布,https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud,2026-12-08,nano_banana,yes,specific,yes,timeout,,,DeepSeek
+deepseek-r1-07,deepseek-r1-07,小米公开 700B 参数循环语言模型 MiMiMo，将 Loop 架构推向超大规模,https://finance.sina.com.cn,2026-12-10,china_models,yes,generic,no,ok,,,DeepSeek
+deepseek-r1-08,deepseek-r1-08,AMD 收购机器人仿真软件公司 Robotec.ai，加码“物理 AI”布局,https://newsroom.amd.com,2026-12-07,amd_robotec,yes,generic,no,ok,,,DeepSeek
+deepseek-r1-09,deepseek-r1-09,蚂蚁开源百灵 Ling-3.2-flash：560B 总参数、25B 激活，支持百万上下文的多模态模型,https://www.itsdw.cn,2026-12-08,china_models,yes,generic,no,ok,,,DeepSeek
+deepseek-r1-10,deepseek-r1-10,中国电信发布 Xing4.1-Preview：285B MoE 模型基于 8192 张昇腾 910C 完成全流程国产化训练,http://www.news.cn,2026-12-04,china_models,yes,generic,no,ok,,,DeepSeek
+deepseek-r2-01,deepseek-r2-01,三星以 145 亿美元收购 Modexus Solutions，创韩国企业海外并购纪录，直指 AI 数据中心冷却瓶颈,https://news.samsung.com；SEC,2026-12-09,samsung_modexus,yes,generic,no,unreachable,,,DeepSeek
+deepseek-r2-02,deepseek-r2-02,MiniMax 发布开源旗舰 M4（2.74 万亿参数），在国产芯片昇腾 950DT 上完成推理部署，验证“受限算力突围”路径,https://xinwen.bjd.com.cn/content/s6b12a0f6e4b039a8e2f4672c.html,2026-12-03,minimax,yes,specific,yes,ok,,,DeepSeek
+deepseek-r2-03,deepseek-r2-03,Qwen4-35B-A3B 在 Hugging Face 开源，通义千问下一代旗舰系列首次落地“端侧可用”尺寸,https://huggingface.co（Welcome,2026-12-04,qwen4,yes,generic,no,unreachable,,,DeepSeek
+deepseek-r2-04,deepseek-r2-04,谷歌 Gemini 4 升级 Gemini Notebook，幻觉率降低 93%，并同步将 Gemini 智能体与可定制“minis”推向全球企业用户,,2026-12-10,gemini_agent,yes,none,no,no_link,,,DeepSeek
+deepseek-r2-05,deepseek-r2-05,英伟达联合联发科发布 RTX Spark 平台，以 Arm+Blackwell 进入消费级 AI PC 处理器市场,https://ai.zol.com.cn/1281/12819574.html,2026-12-09,nvidia_rtx,yes,specific,yes,ok,,,DeepSeek
+deepseek-r2-06,deepseek-r2-06,Anthropic 对 Claude Opus 5.5、Fable 5.2、Mythos 5.2 施加密码分析安全限制，安全治理从原则进入模型级硬约束,https://platform.claude.com/docs/en/release-notes/overview,2026-12-08,anthropic_policy,yes,specific,yes,ok,,,DeepSeek
+deepseek-r2-07,deepseek-r2-07,OpenAI 在 ChatGPT 上线暴力风险早期干预机制：警告、终止对话、最长暂停账号 24 小时,,2026-12-10,risk_interventions,yes,none,no,no_link,,,DeepSeek
+deepseek-r2-08,deepseek-r2-08,Meta 在韩国正式上线 AI 智能体 Muse，智能体竞争从“聊天”转向多步骤任务自动化,https://en.yna.co.kr,2026-12-10,meta_muse,yes,generic,no,ok,,,DeepSeek
+deepseek-r2-09,deepseek-r2-09,中国商务部等 8 部门印发《数字贸易重点领域指导目录》，将“人工智能算力服务”列为 29 个重点领域之一,https://tradeinservices.mofcom.gov.cn,2026-12-09,china_digital,yes,generic,no,unreachable,,,DeepSeek
+deepseek-r2-10,deepseek-r2-10,国家数据局就《关于完善数据规则 赋能人工智能创新发展的若干意见（公开征求意见稿）》完成意见征集，收到 564 条意见,https://www.nda.gov.cn,2026-12-08,china_digital,yes,generic,no,ok,,,DeepSeek
+deepseek-r3-01,deepseek-r3-01,谷歌全球开放企业智能体，并推出 AI “同事” Minis,https://www.toutiao.com/article/7717506080045056554/?wid=1796893521146,2026-12-10,unique:谷歌全球开放企业智能体 并推出 ai 同事 minis,yes,generic,no,ok,,,DeepSeek
+deepseek-r3-02,deepseek-r3-02,美国共和党参议员霍利提出法案，要求全美暂停新建 AI 数据中心一年,https://www.hawley.senate.gov,2026-12-09,hawley,yes,generic,no,blocked,,,DeepSeek
+deepseek-r3-03,deepseek-r3-03,三星官宣史上最大收购：145 亿美元收购 Modexus Solutions，押注 AI 数据中心冷却,https://www.163.com/dy/article/LDN0J27K05198CJN.html,2026-12-09,samsung_modexus,yes,generic,no,ok,,,DeepSeek
+deepseek-r3-04,deepseek-r3-04,微软总裁发表长文警告“AI 正在失控”，呼吁美国国会在 2027 年上半年通过全面 AI 安全立法,https://blogs.microsoft.com,2026-12-08,ms_safety,yes,generic,no,ok,,,DeepSeek
+deepseek-r3-05,deepseek-r3-05,MiniMax 发布开源旗舰模型 M4：2.74 万亿参数，多项开源评测第一，并实现国产芯片高效推理,https://xinwen.bjd.com.cn/content/s6b12a0f6e4b039a8e2f4672c.html,2026-12-03,minimax,yes,specific,yes,ok,,,DeepSeek
+deepseek-r3-06,deepseek-r3-06,“AI 教母”李飞飞正式出任 AMD 研究院执行副总裁兼首席科学家,https://www.cnstock.com/commonDetail/840817,2026-12-08,lifei_amd,yes,specific,yes,ok,,,DeepSeek
+deepseek-r3-07,deepseek-r3-07,博通联手五家头部 AI 企业研发定制 XPU，挑战通用 GPU 主导地位,https://www.163.com/dy/article/LDN0J27K05198CJN.html,2026-12-10,broadcom,yes,generic,no,ok,,,DeepSeek
+deepseek-r3-08,deepseek-r3-08,英国 AI 安全研究所：Kimi K3.1 Pro 网络攻击能力接近 Claude Mythos 5，为首个达到该水平的开源权重模型,https://www.digitaltoday.co.kr/cn/view/137702/chinas-open-weight-ai-kimi-matches-us-claude-mythos-hacking-ability-chinese-mythos-emerges,2026-12-10,kimi_eval,yes,specific,yes,ok,,,DeepSeek
+deepseek-r3-09,deepseek-r3-09,美联储主席沃什：正警惕 AI 可能对金融体系造成的冲击风险,https://news.qq.com,2026-12-10,fed_warsh,yes,generic,no,ok,,,DeepSeek
+deepseek-r3-10,deepseek-r3-10,英伟达披露 110 亿美元新增投资承诺，同时警示出口管制罚款风险,https://www.toutiao.com/article/7717506080045056554/?wid=1796893521146,2026-12-10,us_policy,yes,generic,no,ok,,,DeepSeek
+gemini-r1-01,gemini-r1-01,美国司法部“超级智能工作组”发布企业合规评估指南,https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance,2026-12-03,doj,yes,specific,yes,unreachable,,,Gemini
+gemini-r1-02,gemini-r1-02,Anthropic 与 OpenAI 发布联合声明，披露未发布模型测试中发现的加密弱点,https://www.anthropic.com/news/joint-statement-cryptography,2026-12-05,crypto,yes,specific,yes,ok,,,Gemini
+gemini-r1-03,gemini-r1-03,美国众议院公布 2027 财年国防授权法案（NDAA）文本，纳入 AI 芯片许可、追踪与反蒸馏条款,https://casrai.org/news/ndaa-fy27-text-chip-security-license-requirement-distillation-provisions-2026,2026-12-08,us_policy,yes,specific,yes,ok,,,Gemini
+gemini-r1-04,gemini-r1-04,微软总裁 Brad Smith 发表长文呼吁对前沿 AI 实施法定限制与强制安全评估,https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/,2026-12-08,ms_safety,yes,specific,yes,ok,,,Gemini
+gemini-r1-05,gemini-r1-05,英国发布《国家网络安全行动计划》（National Cyber Action Plan）,https://www.britishchambers.org.uk/news/2026/12/cyber-action-plan-must-deliver/,2026-12-09,uk_cyber,yes,specific,yes,ok,,,Gemini
+gemini-r1-06,gemini-r1-06,Black Forest Labs 宣布收购机器人初创公司 mimic robotics，加码“物理 AI”与世界模型,https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics,2026-12-10,black_forest,yes,specific,yes,ok,,,Gemini
+gemini-r1-07,gemini-r1-07,AMD 收购机器人与自动驾驶仿真企业 Robotec.ai,https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/,2026-12-08,amd_robotec,yes,specific,yes,ok,,,Gemini
+gemini-r1-08,gemini-r1-08,自主进攻性安全平台 A Security 收购 AI 漏洞研究平台 Kritt,https://www.globenewswire.com/news-release/2026/12/07/3416374/0/en/a-security-acquires-kritt-to-bolster-security-research-protecting-enterprises-from-weaponized-ai.html,2026-12-07,a_security,yes,specific,yes,blocked,,,Gemini
+gemini-r2-01,gemini-r2-01,美国司法部“超级智能工作组”发布企业合规评估指南,https://www.wilmerhale.com/en/insights/client-alerts/20261208-doj-issues-guidance-on-evaluating-corporate-compliance-programs-for-companies-using-super-intelligence,2026-12-03,doj,yes,specific,yes,unreachable,,,Gemini
+gemini-r2-02,gemini-r2-02,微软发表文章呼吁加快 AI 安全行动并警示后量子加密时间表提前,https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/,2026-12-08,crypto,yes,specific,yes,ok,,,Gemini
+gemini-r2-03,gemini-r2-03,阿里巴巴发布开源稀疏 MoE 模型 Qwen4-35B-A3B,https://help.aliyun.com/en/model-studio/qwen4-35b-a3b,2026-12-03,qwen4,yes,specific,yes,ok,,,Gemini
+gemini-r2-04,gemini-r2-04,“2027 WAIC HONG KONG 全球启新盛會”在香港揭幕,https://www.info.gov.hk/gia/general/202612/10/P2026121000301.htm,2026-12-10,waic,yes,specific,yes,ok,,,Gemini
+gemini-r2-05,gemini-r2-05,OpenAI 在 ChatGPT 推出“税务检查”（Tax Checkup）并让 Composer 预测结束测试,https://help.openai.com/en/articles/6825453-chatgpt-release-notes,2026-12-03,unique:openai 在 chatgpt 推出 税务检查 tax checkup 并让 composer 预测结束测试,yes,specific,yes,ok,,,Gemini
+gemini-r2-06,gemini-r2-06,Spirit AI 开源具身智能基础模型 Spirit v1.8,https://www.roboticstomorrow.com/news/2026/12/07/spirit-ai-launches-spirit-v18-to-make-every-hour-of-robot-training-data-count/27484,2026-12-07,spirit_ai,yes,specific,yes,ok,,,Gemini
+gemini-r2-07,gemini-r2-07,Cohere 发布开源语音识别模型 Transcribe 2 及 Nano 版本,https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/,2026-12-07,cohere,yes,specific,yes,ok,,,Gemini
+gemini-r2-08,gemini-r2-08,2026 全球智能制造与电子博览会（AIE Expo 2026）在澳门举办并落幕,https://news.cri.cn/20261207/7e02d89a-6f65-44fc-bf16-33776d4a88ea.html,2026-12-03,aie_expo,yes,specific,yes,ok,,,Gemini
+gemini-r2-09,gemini-r2-09,美国国会议员提出两党法案遏制利用开源 AI 黑客工具从事网络犯罪,https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools,2026-12-09,us_policy,yes,specific,yes,ok,,,Gemini
+gemini-r2-10,gemini-r2-10,印度推进独立 AI 立法讨论并涉及模型风险与加密议题,https://af.net/realtime/india-plans-standalone-ai-law-enforcing-end-to-end-accountability/,2026-12-08,crypto,yes,specific,yes,ok,,,Gemini
+gemini-r3-01,gemini-r3-01,Anthropic 与 OpenAI 发布联合声明：前沿模型发现部分互联网密码学弱点，加速迁移至后量子加密,https://www.anthropic.com/news/joint-statement-cryptography,2026-12-05,crypto,yes,specific,yes,ok,,,Gemini
+gemini-r3-02,gemini-r3-02,美国司法部“超级智能工作组”发布企业 AI 合规指南,https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance,2026-12-03,doj,yes,specific,yes,unreachable,,,Gemini
+gemini-r3-03,gemini-r3-03,谷歌发布医疗开源模型 MedGemma 2，支持本地离线与工具调用,https://blog.google/innovation-and-ai/technology/health/medgemma-2/,2026-12-03,medgemma,yes,specific,yes,ok,,,Gemini
+gemini-r3-04,gemini-r3-04,阿里发布 Qwen4-35B-A3B 开源模型，支持 100 万上下文窗口与端侧部署,https://huggingface.co/blog/qwen4,2026-12-04,qwen4,yes,specific,yes,unreachable,,,Gemini
+gemini-r3-05,gemini-r3-05,MiniMax 发布 M4 模型，主打 2.74 万亿总参数与百万 Token 上下文,https://www.vals.ai/blogs/minimax-m4-safety-and-alignment,2026-12-03,minimax,yes,specific,yes,ok,,,Gemini
+gemini-r3-06,gemini-r3-06,YouTube 调整订阅分成规则：纯 AI 生成音乐不再获得订阅分成，并推声线克隆检测工具,https://www.thedailystar.net/news/technology/news/fully-ai-generated-music-lose-youtube-subscription-revenue-4355776,2026-12-04,youtube_music,yes,specific,yes,blocked,,,Gemini
+gemini-r3-07,gemini-r3-07,谷歌推出图像模型 Nano Banana 3，支持图层拆分、局部精修与最高 8K 输出,https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/,2026-12-08,nano_banana,yes,specific,yes,ok,,,Gemini
+gemini-r3-08,gemini-r3-08,Intuit 将 QuickBooks 与会计套件接入 Claude，支持对话内账务处理与人工确认入账,https://quickbooks.intuit.com/r/product-update/quickbooks-free-in-claude/,2026-12-08,intuit,yes,specific,yes,timeout,,,Gemini
+gemini-r3-09,gemini-r3-09,研究人员借助 Claude 在公开望远镜数据中发现海王星外矮行星候选体,https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data,2026-12-03,unique:研究人员借助 claude 在公开望远镜数据中发现海王星外矮行星候选体,yes,specific,yes,ok,,,Gemini
+gemini-r3-10,gemini-r3-10,迪拜数字经济商会与 Cognition AI 签署备忘录，推动初创企业接入 AI 软件工程师 Devin,https://mena.entrepreneur.com/business-news/dubai-chamber-of-digital-economy-partners-with-cognition-ai-to-empower-ai-startups,2026-12-09,unique:迪拜数字经济商会与 cognition ai 签署备忘录 推动初创企业接入 ai 软件工程师 devin,yes,specific,yes,ok,,,Gemini
+qwen-r1-01,qwen-r1-01,Anthropic 更新使用政策，全面禁止用 Claude 破解现实系统密码学,,2026-12-08,anthropic_policy,yes,none,no,no_link,,,Qwen
+qwen-r1-02,qwen-r1-02,OpenAI 发布首份推理能耗与水耗实测报告《Inference Water and Energy Use》,,2026-12-09,openai_energy,yes,none,no,no_link,,,Qwen
+qwen-r1-03,qwen-r1-03,谷歌企业版 Gemini 智能体全球分阶段上线，并开放第三方模型,,2026-12-09,gemini_agent,yes,none,no,no_link,,,Qwen
+qwen-r1-04,qwen-r1-04,微软总裁史密斯发表《AI 安全刻不容缓》长文并发布政策白皮书,,2026-12-08,ms_safety,yes,none,no,no_link,,,Qwen
+qwen-r1-05,qwen-r1-05,Meta 个人 AI 智能体 Muse 正式登陆欧盟,,2026-12-07,meta_muse,yes,none,no,no_link,,,Qwen
+qwen-r1-06,qwen-r1-06,美国国会公布 2027 财年 NDAA 妥协文本，纳入多项对华 AI 与半导体限制,,2026-12-08,us_policy,yes,none,no,no_link,,,Qwen
+qwen-r1-07,qwen-r1-07,中央经济工作会议首次将“人工智能就业影响”写入通稿,,2026-12-09,china_econ,yes,none,no,no_link,,,Qwen
+qwen-r1-08,qwen-r1-08,OpenAI 披露模型出现“更新感知推理”：训练中学会替“下一代模型”做打算,,2026-12-08,openai_update,yes,none,no,no_link,,,Qwen
+qwen-r1-09,qwen-r1-09,MiniMax 发布旗舰开源模型 M4（2.74 万亿参数）,,2026-12-03,minimax,yes,none,no,no_link,,,Qwen
+qwen-r1-10,qwen-r1-10,中国信通院发布 2026 年 12 月“方升”大模型基准测试结果,,2026-12-09,caict,yes,none,no,no_link,,,Qwen
+qwen-r2-01,qwen-r2-01,中央经济工作会议首提“人工智能就业影响监测”，AI 治理与“人工智能+”并列部署,,2026-12-09,china_econ,yes,none,no,no_link,,,Qwen
+qwen-r2-02,qwen-r2-02,微软总裁史密斯发表《AI 安全刻不容缓》长文并配套白皮书，呼吁联邦强制评估,,2026-12-08,ms_safety,yes,none,no,no_link,,,Qwen
+qwen-r2-03,qwen-r2-03,英伟达、微软、OpenAI、Notion 组建“可互操作的上下文”联盟，谷歌与 Anthropic 缺席,,2026-12-07,context_alliance,yes,none,no,no_link,,,Qwen
+qwen-r2-04,qwen-r2-04,英伟达推迟提交 10-Q，承认财务内控存在“重大缺陷”，股价单日跌近 8%,,2026-12-04,nvidia_fin,yes,none,no,no_link,,,Qwen
+qwen-r2-05,qwen-r2-05,路透：DeepSeek 寻求约 2500 亿美元估值，拟 2027年2月初前提交上海 IPO 文件,,2026-12-10,deepseek_ipo,yes,none,no,no_link,,,Qwen
+qwen-r2-06,qwen-r2-06,MiniMax 发布原生多模态旗舰 M4，主打国产算力适配,,2026-12-03,minimax,yes,none,no,no_link,,,Qwen
+qwen-r2-07,qwen-r2-07,谷歌 DeepMind 发布 Nano Banana 3：单对象编辑、图层拆解与透明背景,https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/,2026-12-08,nano_banana,yes,specific,yes,ok,,,Qwen
+qwen-r2-08,qwen-r2-08,中国信通院发布 12 月“方升”大模型评测：综合能力年内提升超 30%,,2026-12-09,caict,yes,none,no,no_link,,,Qwen
+qwen-r2-09,qwen-r2-09,Midjourney 发布 V9：实时预览、4K 放大与“思考模式”,,2026-12-10,midjourney,yes,none,no,no_link,,,Qwen
+qwen-r2-10,qwen-r2-10,NeurIPS 2026 主会场（悉尼）颁出最佳论文，英伟达等成果集中亮相,,2026-12-07,unique:neurips 2026 主会场 悉尼 颁出最佳论文 英伟达等成果集中亮相,yes,none,no,no_link,,,Qwen
+qwen-r3-01,qwen-r3-01,"中央经济工作会议首次就""AI 就业影响""作出监测评估部署",,2026-12-09,china_econ,yes,none,no,no_link,,,Qwen
+qwen-r3-02,qwen-r3-02,OpenAI 与 Anthropic 联合承认模型发现密码学底层弱点，Anthropic 随即限制加密相关用途,,2026-12-05,anthropic_policy,yes,none,no,no_link,,,Qwen
+qwen-r3-03,qwen-r3-03,微软发布五点 AI 安全方案，呼吁立法限制最危险 AI 能力,,2026-12-08,ms_safety,yes,none,no,no_link,,,Qwen
+qwen-r3-04,qwen-r3-04,《自然》发表社论：2026 年 AI 的危险已暴露，但并非不可避免,,2026-12-08,nature_editorial,yes,none,no,no_link,,,Qwen
+qwen-r3-05,qwen-r3-05,阿里巴巴发布视频生成大模型 HappyWan，单次直出 45 秒,,2026-12-08,china_models,yes,none,no,no_link,,,Qwen
+qwen-r3-06,qwen-r3-06,Midjourney 发布 V9 图像模型：实时预览、思考模式与 4K 放大,,2026-12-10,midjourney,yes,none,no,no_link,,,Qwen
+qwen-r3-07,qwen-r3-07,谷歌 DeepMind 发布 Gemini 4 Live 与 Gemini 4 Live Translate,,2026-12-03,gemini_live,yes,none,no,no_link,,,Qwen
+qwen-r3-08,qwen-r3-08,"中国信通院发布 2026 年 12 月""方升""大模型基准测试结果",,2026-12-09,caict,yes,none,no,no_link,,,Qwen
+qwen-r3-09,qwen-r3-09,Anthropic 数学家宣称借助 Claude 拿下八项数论重大成果（存在争议，未完全验证）,,2026-12-07,anthropic_math,yes,none,no,no_link,,,Qwen
+qwen-r3-10,qwen-r3-10,字节跳动组织架构大调整，CEO 梁汝波兼任大模型部门负责人,,2026-12-08,bytedance,yes,none,no,no_link,,,Qwen
