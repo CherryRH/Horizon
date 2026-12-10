@@ -3,6 +3,6 @@ pilot/
 summaries/
 results/run-*.json
 results/run-*.log
-results/raw-chat/
+results/raw_chat/
 
 __pycache__/
