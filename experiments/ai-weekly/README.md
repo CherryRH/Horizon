@@ -85,6 +85,28 @@ ChatGPT is a result about source coverage, not a reason to change the treatment
 mid-experiment. A broader-source variant, if time permits, must be a separate
 exploratory arm with its own runs and a clear label.
 
+
+### Why not use the wizard's default AI preset?
+
+The local preset catalog's `AI` match has eight entries:
+
+- r/MachineLearning
+- r/LocalLLaMA
+- Simon Willison
+- Karpathy GitHub user events
+- vLLM GitHub releases
+- 量子位
+- 新智元
+- AIHOT Daily
+
+Only Simon Willison and 量子位 overlap with this experiment's eight sources. The
+default is not a superset: it adds Reddit, GitHub, and two Chinese feeds, but
+removes OpenAI, Google AI, Google DeepMind, TechCrunch, MIT Technology Review,
+and The Verge. It is a different treatment, not a more comprehensive one.
+Reddit was also unreachable in this environment, and GitHub without a token can
+be rate-limited, so switching now would both invalidate the frozen H1 runs and
+make the run less reliable. A wizard-default arm can be a separate H2 later.
+
 ## Web-chat baselines
 
 Collect at least ChatGPT and DeepSeek; Kimi and Qwen are optional if time permits.
