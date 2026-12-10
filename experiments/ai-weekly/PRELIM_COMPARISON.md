@@ -151,3 +151,23 @@ That is a concrete, evidence-based recommendation rather than a claim that
 4. Compute coverage, precision, source diversity, link validity, and
    auditability.
 5. Report the pilot as directional evidence, with the source-access caveat.
+
+## Why not expand Horizon's sources now?
+
+Do **not** change the eight-source config for the remaining comparison runs. The
+source set is part of the treatment; expanding it after seeing the ChatGPT answer
+would tune Horizon to the baseline and invalidate the comparison as evidence.
+Low overlap is itself a finding: it shows that Horizon's coverage is bounded by
+its configured source surface. It is not a reason to change the treatment midway.
+
+If source expansion is worth testing, run it as a separate, clearly labelled
+exploratory arm after the frozen comparison:
+
+- keep the current eight-source results as H1
+- add a second config (H2) with a few missing first-party/research sources
+- use the same prompt and window
+- report H2 separately, not as a replacement for H1
+
+H2 would answer "does expanding sources close the coverage gap?" but it would no
+longer be the same pre-registered treatment. For the course pre, the frozen H1
+result plus the source-coverage finding is sufficient.

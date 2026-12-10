@@ -76,6 +76,15 @@ Artifacts:
 - `pilot/` — two early combined-quota runs used only to document source concentration
 - `source_audit.md` — feed reachability/volume pre-flight
 
+
+### Frozen treatment
+
+The eight-source config is frozen for all three formal runs. Do not add or remove
+sources between repeats or after seeing a web-chat answer. A low overlap with
+ChatGPT is a result about source coverage, not a reason to change the treatment
+mid-experiment. A broader-source variant, if time permits, must be a separate
+exploratory arm with its own runs and a clear label.
+
 ## Web-chat baselines
 
 Collect at least ChatGPT and DeepSeek; Kimi and Qwen are optional if time permits.
