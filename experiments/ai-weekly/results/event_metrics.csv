@@ -1,0 +1,5 @@
+product,items,known_events,unique_events,consensus_events_covered,union_coverage,consensus_coverage
+ChatGPT,30,17,13,9,0.3607,0.6429
+DeepSeek,30,21,10,12,0.3607,0.8571
+Gemini,28,18,14,7,0.3443,0.5
+Qwen,30,20,10,11,0.3443,0.7857
