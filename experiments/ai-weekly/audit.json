@@ -1,0 +1,328 @@
+{
+  "runs": [
+    {
+      "run_id": "run-20261210T095842Z-8c94b0f4",
+      "created_at": "2026-12-10T09:58:42.936503+00:00",
+      "hours": 168,
+      "since": "2026-12-03T09:58:42.937202+00:00",
+      "fetch_status": "success",
+      "raw_count": 103,
+      "scored_count": 103,
+      "filtered_count": 10,
+      "enriched_count": null,
+      "selected_count": 10,
+      "raw_before_merge": 103,
+      "raw_after_merge": 103,
+      "topic_dedup_removed": 4,
+      "balanced_digest_removed": 20,
+      "raw_by_feed": {
+        "Simon Willison": 26,
+        "TechCrunch AI": 20,
+        "量子位 QbitAI": 20,
+        "OpenAI News": 11,
+        "The Verge AI": 10,
+        "Google AI Blog": 8,
+        "MIT Technology Review AI": 7,
+        "Google DeepMind": 1
+      },
+      "selected_by_feed": {
+        "量子位 QbitAI": 3,
+        "Simon Willison": 2,
+        "The Verge AI": 2,
+        "Google AI Blog": 1,
+        "TechCrunch AI": 1,
+        "MIT Technology Review AI": 1
+      },
+      "selected_by_category": {
+        "ai-news": 8,
+        "ai-tools": 2
+      },
+      "selected_by_profile": {
+        "tech-news": 10
+      },
+      "unique_domains": 6,
+      "top_domains": {
+        "mp.weixin.qq.com": 3,
+        "simonwillison.net": 2,
+        "theverge.com": 2,
+        "blog.google": 1,
+        "techcrunch.com": 1,
+        "technologyreview.com": 1
+      },
+      "fetch_failures": {},
+      "selected_ids": [
+        "rss:simonwillison.net_atom_everything_:bdc4caaf08bc9b9b",
+        "rss:simonwillison.net_atom_everything_:de77ce4ef05a038f",
+        "rss:blog.google_technology_ai_rss_:75e5dd0c4a7c72c1",
+        "rss:techcrunch.com_category_artificial-intelligence_feed_:3e16356c0c26c500",
+        "rss:www.technologyreview.com_topic_artificial-intelligence_feed_:9ca974533cb48660",
+        "rss:wechat2rss.xlab.app_feed_7131b577c61365cb47e81000738c10d872685908.xml:ec8de86e0d4ce80b",
+        "rss:wechat2rss.xlab.app_feed_7131b577c61365cb47e81000738c10d872685908.xml:d7c214da449e5e6f",
+        "rss:wechat2rss.xlab.app_feed_7131b577c61365cb47e81000738c10d872685908.xml:3ee7f6931c24e1ab",
+        "rss:www.theverge.com_rss_ai-artificial-intelligence_index.xml:7305290eb02d7a66",
+        "rss:www.theverge.com_rss_ai-artificial-intelligence_index.xml:ee42aa9091ad0773"
+      ]
+    },
+    {
+      "run_id": "run-20261210T100051Z-bd160049",
+      "created_at": "2026-12-10T10:00:51.960451+00:00",
+      "hours": 168,
+      "since": "2026-12-03T10:00:51.960883+00:00",
+      "fetch_status": "success",
+      "raw_count": 103,
+      "scored_count": 103,
+      "filtered_count": 10,
+      "enriched_count": null,
+      "selected_count": 10,
+      "raw_before_merge": 103,
+      "raw_after_merge": 103,
+      "topic_dedup_removed": 2,
+      "balanced_digest_removed": 21,
+      "raw_by_feed": {
+        "Simon Willison": 26,
+        "TechCrunch AI": 20,
+        "量子位 QbitAI": 20,
+        "OpenAI News": 11,
+        "The Verge AI": 10,
+        "Google AI Blog": 8,
+        "MIT Technology Review AI": 7,
+        "Google DeepMind": 1
+      },
+      "selected_by_feed": {
+        "Simon Willison": 2,
+        "量子位 QbitAI": 2,
+        "Google AI Blog": 2,
+        "TechCrunch AI": 1,
+        "MIT Technology Review AI": 1,
+        "The Verge AI": 1,
+        "OpenAI News": 1
+      },
+      "selected_by_category": {
+        "ai-news": 8,
+        "ai-tools": 2
+      },
+      "selected_by_profile": {
+        "tech-news": 10
+      },
+      "unique_domains": 7,
+      "top_domains": {
+        "simonwillison.net": 2,
+        "mp.weixin.qq.com": 2,
+        "blog.google": 2,
+        "techcrunch.com": 1,
+        "technologyreview.com": 1,
+        "theverge.com": 1,
+        "openai.com": 1
+      },
+      "fetch_failures": {},
+      "selected_ids": [
+        "rss:simonwillison.net_atom_everything_:636c24a29654ccb3",
+        "rss:simonwillison.net_atom_everything_:bdc4caaf08bc9b9b",
+        "rss:techcrunch.com_category_artificial-intelligence_feed_:3e16356c0c26c500",
+        "rss:www.technologyreview.com_topic_artificial-intelligence_feed_:899d22436a68ff2d",
+        "rss:wechat2rss.xlab.app_feed_7131b577c61365cb47e81000738c10d872685908.xml:d7c214da449e5e6f",
+        "rss:wechat2rss.xlab.app_feed_7131b577c61365cb47e81000738c10d872685908.xml:3ee7f6931c24e1ab",
+        "rss:www.theverge.com_rss_ai-artificial-intelligence_index.xml:ee42aa9091ad0773",
+        "rss:openai.com_news_rss.xml:945434b71ed25cba",
+        "rss:blog.google_technology_ai_rss_:8930167b62139fb9",
+        "rss:blog.google_technology_ai_rss_:75e5dd0c4a7c72c1"
+      ]
+    },
+    {
+      "run_id": "run-20261210T100345Z-7e40e420",
+      "created_at": "2026-12-10T10:03:45.429648+00:00",
+      "hours": 168,
+      "since": "2026-12-03T10:03:45.430215+00:00",
+      "fetch_status": "success",
+      "raw_count": 103,
+      "scored_count": 103,
+      "filtered_count": 10,
+      "enriched_count": null,
+      "selected_count": 10,
+      "raw_before_merge": 103,
+      "raw_after_merge": 103,
+      "topic_dedup_removed": 3,
+      "balanced_digest_removed": 19,
+      "raw_by_feed": {
+        "Simon Willison": 26,
+        "TechCrunch AI": 20,
+        "量子位 QbitAI": 20,
+        "OpenAI News": 11,
+        "The Verge AI": 10,
+        "Google AI Blog": 8,
+        "MIT Technology Review AI": 7,
+        "Google DeepMind": 1
+      },
+      "selected_by_feed": {
+        "量子位 QbitAI": 3,
+        "Simon Willison": 2,
+        "The Verge AI": 2,
+        "Google AI Blog": 1,
+        "TechCrunch AI": 1,
+        "MIT Technology Review AI": 1
+      },
+      "selected_by_category": {
+        "ai-news": 8,
+        "ai-tools": 2
+      },
+      "selected_by_profile": {
+        "tech-news": 10
+      },
+      "unique_domains": 6,
+      "top_domains": {
+        "mp.weixin.qq.com": 3,
+        "simonwillison.net": 2,
+        "theverge.com": 2,
+        "blog.google": 1,
+        "techcrunch.com": 1,
+        "technologyreview.com": 1
+      },
+      "fetch_failures": {},
+      "selected_ids": [
+        "rss:simonwillison.net_atom_everything_:636c24a29654ccb3",
+        "rss:simonwillison.net_atom_everything_:bdc4caaf08bc9b9b",
+        "rss:blog.google_technology_ai_rss_:8930167b62139fb9",
+        "rss:techcrunch.com_category_artificial-intelligence_feed_:3e16356c0c26c500",
+        "rss:www.technologyreview.com_topic_artificial-intelligence_feed_:899d22436a68ff2d",
+        "rss:wechat2rss.xlab.app_feed_7131b577c61365cb47e81000738c10d872685908.xml:ec8de86e0d4ce80b",
+        "rss:wechat2rss.xlab.app_feed_7131b577c61365cb47e81000738c10d872685908.xml:d7c214da449e5e6f",
+        "rss:wechat2rss.xlab.app_feed_7131b577c61365cb47e81000738c10d872685908.xml:3ee7f6931c24e1ab",
+        "rss:www.theverge.com_rss_ai-artificial-intelligence_index.xml:6f3e9af140b12ebe",
+        "rss:www.theverge.com_rss_ai-artificial-intelligence_index.xml:ee42aa9091ad0773"
+      ]
+    }
+  ],
+  "feed_rows": [
+    {
+      "feed": "Google AI Blog",
+      "raw_mean": 8,
+      "raw_values": [
+        8,
+        8,
+        8
+      ],
+      "selected_mean": 1.33,
+      "selected_values": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "feed": "Google DeepMind",
+      "raw_mean": 1,
+      "raw_values": [
+        1,
+        1,
+        1
+      ],
+      "selected_mean": 0,
+      "selected_values": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "feed": "MIT Technology Review AI",
+      "raw_mean": 7,
+      "raw_values": [
+        7,
+        7,
+        7
+      ],
+      "selected_mean": 1,
+      "selected_values": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "feed": "OpenAI News",
+      "raw_mean": 11,
+      "raw_values": [
+        11,
+        11,
+        11
+      ],
+      "selected_mean": 0.33,
+      "selected_values": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "feed": "Simon Willison",
+      "raw_mean": 26,
+      "raw_values": [
+        26,
+        26,
+        26
+      ],
+      "selected_mean": 2,
+      "selected_values": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "feed": "TechCrunch AI",
+      "raw_mean": 20,
+      "raw_values": [
+        20,
+        20,
+        20
+      ],
+      "selected_mean": 1,
+      "selected_values": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "feed": "The Verge AI",
+      "raw_mean": 10,
+      "raw_values": [
+        10,
+        10,
+        10
+      ],
+      "selected_mean": 1.67,
+      "selected_values": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "feed": "量子位 QbitAI",
+      "raw_mean": 20,
+      "raw_values": [
+        20,
+        20,
+        20
+      ],
+      "selected_mean": 2.67,
+      "selected_values": [
+        3,
+        2,
+        3
+      ]
+    }
+  ],
+  "stability": {
+    "selected_counts": [
+      10,
+      10,
+      10
+    ],
+    "selected_common": 5,
+    "selected_union": 15,
+    "jaccard": 0.3333
+  },
+  "all_failures": {}
+}
