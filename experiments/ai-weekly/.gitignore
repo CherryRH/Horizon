@@ -6,3 +6,6 @@ results/run-*.log
 results/raw_chat/
 
 __pycache__/
+results/enrich-*
+results/summary-*
+results/*.log
