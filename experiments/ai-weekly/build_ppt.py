@@ -312,8 +312,8 @@ def add_paragraph_block(
         font_run(r, size, False, TEXT)
 
 
-def add_caption(slide, text: str, left: float, top: float, width: float) -> None:
-    add_text(slide, text, left, top, width, 0.26, FS_CAPTION, MUTED, bold=False)
+def add_caption(slide, text: str, left: float, top: float, width: float, align=PP_ALIGN.CENTER, color: RGBColor = ACCENT) -> None:
+    add_text(slide, text, left, top, width, 0.26, FS_CAPTION, color, bold=True, align=align)
 
 
 def add_notes(slide, text: str) -> None:
@@ -446,7 +446,7 @@ def build() -> Path:
         ["OpenAI News", "一手实验室", "11", "0.33"],
         ["Google DeepMind", "一手研究", "1", "0.00"],
     ]
-    add_caption(s, "表 1  Horizon 各信源的抓取条目与平均入选条数", M, 1.25, 12.0)
+    add_caption(s, "表 1  Horizon 各信源的抓取条目与平均入选条数", M, 1.25, 12.0, align=PP_ALIGN.LEFT, color=MUTED)
     add_table(s, data, M, 1.54, 7.05, [2.35, 2.00, 1.45, 1.25], 14, 0.415, left_cols={0, 1})
     add_metric(s, "8", "个信源，全部可访问", 8.45, 1.48, 2.15, ACCENT)
     add_metric(s, "103", "条内容进入筛选", 10.75, 1.48, 1.95, ACCENT)
@@ -473,7 +473,7 @@ def build() -> Path:
         ["DeepSeek", "3", "deepseek-4.1-flash（深度思考）", "China", "三次都给出 10 条；中国模型、政策和产业新闻偏多；部分链接只到首页或转载页。"],
         ["Qwen", "3", "auto（思考研究）", "China", "三次都给出 10 条；绝大多数条目没有可点击来源；内容偏国内政策、模型和评测。"],
     ]
-    add_caption(s, "表 2  四个网页产品的会话数、模型记录与采集情况", M, 1.25, 12.0)
+    add_caption(s, "表 2  四个网页产品的会话数、模型记录与采集情况", M, 1.25, 12.0, align=PP_ALIGN.LEFT, color=MUTED)
     add_table(s, data, M, 1.54, 12.0, [1.55, 0.95, 3.55, 1.05, 4.90], 13.5, 0.80, left_cols={0, 2, 4})
     add_text(s, "四组回答的条目数：ChatGPT、DeepSeek、Qwen 各 30 条，Gemini 28 条（第一次只有 8 条）。", M, 5.67, 12.0, 0.32, 15, TEXT)
     add_text(s, "“auto”不是同一模型：网页端不暴露确切版本，搜索状态也可能随会话变化。", M, 6.07, 12.0, 0.30, 13, MUTED)
@@ -482,14 +482,14 @@ def build() -> Path:
 
     # 7. Citation links
     s = base_slide(prs, "各产品的引用链接情况", "对照数据", 7, total)
-    add_caption(s, "图 1  各产品主链接指向具体文章、栏目页或无链接的条目数", M, 1.24, 12.0)
     add_chart(
         s, XL_CHART_TYPE.COLUMN_STACKED,
         ["ChatGPT", "DeepSeek", "Gemini", "Qwen", "Horizon"],
         [("具体文章", [20, 8, 28, 1, 30]), ("首页或栏目", [0, 20, 0, 0, 0]), ("无链接", [10, 2, 0, 29, 0])],
-        0.55, 1.52, 7.65, 4.35, [ACCENT, ACCENT_3, RGBColor(0xD8, 0xD8, 0xD8)], "0", True, stacked=True,
+        0.55, 1.50, 7.65, 4.25, [ACCENT, ACCENT_3, RGBColor(0xD8, 0xD8, 0xD8)], "0", True, stacked=True,
         x_title="产品", y_title="条目数（条）",
     )
+    add_caption(s, "图 1  各产品主链接指向具体文章、栏目页或无链接的条目数", 0.55, 5.86, 7.65)
     add_text(
         s,
         "先看链接指向哪里。Gemini 和 Horizon 的条目基本都能落到具体文章；ChatGPT 前两次较完整，第三次没有显示链接；DeepSeek 有相当一部分链接只到首页或转载页；Qwen 几乎不给链接。",
@@ -500,19 +500,19 @@ def build() -> Path:
         "自动检查中，ChatGPT 有 16 条、DeepSeek 22 条、Gemini 21 条、Qwen 1 条可以正常打开。但能打开只是第一步：读者还要能顺着链接找到对应文章，才能核对标题、日期和数字。",
         8.45, 4.05, 4.25, 1.75, 15,
     )
-    add_text(s, "注：403 或超时只记为“无法自动打开”，不判为死链。", 8.45, 6.22, 4.25, 0.28, 12, MUTED)
+    add_text(s, "注：403 或超时只记为“无法自动打开”，不判为死链。", 8.45, 6.30, 4.25, 0.28, 12, MUTED)
     add_notes(s, "用自然语言描述图表，说明链接指向和可核验性的关系。")
 
     # 8. Coverage vs verifiability
     s = base_slide(prs, "覆盖与可核验比例", "核心指标", 8, total)
-    add_caption(s, "图 2  各产品的共识覆盖率与可核验比例", M, 1.24, 12.0)
     add_chart(
         s, XL_CHART_TYPE.COLUMN_CLUSTERED,
         ["ChatGPT", "DeepSeek", "Gemini", "Qwen", "Horizon"],
         [("共识覆盖率", [64.3, 85.7, 50.0, 78.6, 28.6]), ("可核验比例", [66.7, 26.7, 100.0, 3.3, 100.0])],
-        0.55, 1.52, 8.0, 4.35, [ACCENT_2, ACCENT], '0.0"%"', True, max_scale=100,
+        0.55, 1.50, 8.0, 4.25, [ACCENT_2, ACCENT], '0.0"%"', True, max_scale=100,
         x_title="产品", y_title="比例（%）",
     )
+    add_caption(s, "图 2  各产品的共识覆盖率与可核验比例", 0.55, 5.86, 8.0)
     add_text(s, "共识覆盖率", 8.55, 1.55, 4.05, 0.32, 16, ACCENT_2, bold=True)
     add_text(s, "在 14 个被多个产品共同提到的事件中，覆盖了几个。", 8.55, 1.92, 4.05, 0.62, 13.5, MUTED)
     add_text(s, "可核验比例", 8.55, 2.72, 4.05, 0.32, 16, ACCENT, bold=True)
@@ -522,20 +522,20 @@ def build() -> Path:
         "从图上看，DeepSeek 和 Qwen 覆盖的事件更多，但可核验比例低；Gemini 和 Horizon 的可核验比例高，但覆盖的事件少；ChatGPT 在中间。",
         8.55, 4.02, 4.05, 1.65, 14, TEXT,
     )
-    add_text(s, "注：共识事件由关键词辅助整理，最终仍需人工复核。", M, 6.28, 12.0, 0.28, 12, MUTED)
+    add_text(s, "注：共识事件由关键词辅助整理，最终仍需人工复核。", M, 6.38, 12.0, 0.28, 12, MUTED)
     add_notes(s, "把 evidence precision 改称为可核验比例，避免术语堆叠。")
 
     # 9. Factual coding
     s = base_slide(prs, "20 条样本的事实编码结果", "人工核对", 9, total)
-    add_caption(s, "图 3  20 条样本的事实编码结果", M, 1.24, 12.0)
     add_chart(
         s, XL_CHART_TYPE.COLUMN_STACKED,
         ["ChatGPT", "Gemini", "DeepSeek", "Qwen"],
         [("属实", [3, 5, 0, 0]), ("部分属实", [0, 0, 2, 0]), ("不属实", [0, 0, 2, 0]), ("无法核验", [2, 0, 1, 5])],
-        0.55, 1.52, 7.8, 3.35, [ACCENT, ACCENT_2, WARM, RGBColor(0xD8, 0xD8, 0xD8)], "0", True, stacked=True,
+        0.55, 1.50, 7.8, 3.25, [ACCENT, ACCENT_2, WARM, RGBColor(0xD8, 0xD8, 0xD8)], "0", True, stacked=True,
         x_title="产品", y_title="条目数（条）",
     )
-    add_text(s, "每个产品抽 5 条，单编码；无法核验不等于虚假。", M, 5.00, 7.8, 0.30, 13, MUTED)
+    add_caption(s, "图 3  20 条样本的事实编码结果", 0.55, 4.86, 7.8)
+    add_text(s, "每个产品抽 5 条，单编码；无法核验不等于虚假。", M, 5.18, 7.8, 0.30, 13, MUTED)
     add_text(
         s,
         "Gemini 的 5 条都能核实；ChatGPT 有 3 条属实，另外 2 条来自没有显示链接的第三次回答，无法从原文核对。",
@@ -551,19 +551,19 @@ def build() -> Path:
     stats = [("8", "属实"), ("2", "部分属实"), ("2", "不属实"), ("8", "无法核验")]
     stat_colors = [ACCENT, ACCENT_2, WARM, RGBColor(0x9A, 0xA5, 0xAD)]
     for i, (number, label) in enumerate(stats):
-        add_small_stat(s, number, label, 0.55 + i * 1.95, 5.45, 1.80, stat_colors[i])
+        add_small_stat(s, number, label, 0.55 + i * 1.95, 5.52, 1.80, stat_colors[i])
     add_notes(s, "用中文标签呈现四个类别，强调无法核验不等于虚假。")
 
     # 10. Events
     s = base_slide(prs, "事件覆盖：共识事件与独有事件", "事件结构", 10, total)
-    add_caption(s, "图 4  各产品独有的 AI 事件数", M, 1.24, 12.0)
     add_chart(
         s, XL_CHART_TYPE.COLUMN_CLUSTERED,
         ["ChatGPT", "DeepSeek", "Gemini", "Qwen", "Horizon"],
         [("独有事件", [13, 10, 14, 10, 9])],
-        0.55, 1.52, 7.55, 4.15, [ACCENT_2], "0", False,
+        0.55, 1.50, 7.55, 4.05, [ACCENT_2], "0", False,
         x_title="产品", y_title="独有事件数（个）",
     )
+    add_caption(s, "图 4  各产品独有的 AI 事件数", 0.55, 5.66, 7.55)
     add_text(s, "共 61 个事件：14 个共识，47 个独有", 8.35, 1.55, 4.35, 0.50, 17, TEXT, bold=True)
     add_text(
         s,
@@ -583,8 +583,7 @@ def build() -> Path:
 
     # 11. Positioning
     s = base_slide(prs, "各产品的覆盖与可核验性位置", "综合判断", 11, total)
-    add_caption(s, "图 5  各产品的共识覆盖率与可核验比例位置", M, 1.24, 12.0)
-    px, py, pw, ph = 1.55, 1.95, 10.6, 3.65
+    px, py, pw, ph = 1.55, 1.85, 10.6, 3.55
     axis_h = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(px), Inches(py + ph), Inches(pw), Inches(0.025))
     axis_h.fill.solid(); axis_h.fill.fore_color.rgb = LINE; axis_h.line.fill.background()
     axis_v = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(px), Inches(py), Inches(0.025), Inches(ph))
@@ -611,9 +610,10 @@ def build() -> Path:
     add_text(
         s,
         "越靠右，覆盖的事件越多；越靠上，条目越容易核验。Horizon 和 Gemini 在左上，DeepSeek 和 Qwen 在右下，ChatGPT 在中间。",
-        M, 5.92, 12.0, 0.58, 14.5, TEXT,
+        M, 5.98, 12.0, 0.58, 14.5, TEXT,
     )
-    add_text(s, "注：位置按表格数值映射，仅作概念定位，不是统计模型。", M, 6.58, 12.0, 0.24, 12, MUTED)
+    add_caption(s, "图 5  各产品的共识覆盖率与可核验比例位置", M, 5.64, 12.0)
+    add_text(s, "注：位置按表格数值映射，仅作概念定位，不是统计模型。", M, 6.62, 12.0, 0.24, 12, MUTED)
     add_notes(s, "用一张散点图收束 tradeoff，标题只说明图的内容。")
 
     # 12. Value and limits
