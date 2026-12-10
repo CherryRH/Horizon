@@ -1,6 +1,10 @@
 # AI weekly audit — preliminary Horizon results
 
 Status: **preliminary**, before web-chat baselines are collected.
+
+Language: the initial selection runs generated analysis-only English item text.
+A post-hoc language-parity pass enriched the same filtered items in place and
+regenerated Chinese summaries; the selected item sets are unchanged.
 Window: 2026-12-03 17:58 — 2026-12-10 17:58 Asia/Shanghai (168 hours).
 
 ## Source audit
@@ -47,6 +51,14 @@ Across the three runs, 5 selected items were common, 15 were in the union
 - Google DeepMind contributed 1 item and OpenAI contributed 0–1 items per run;
   low selected counts do not mean they were unreachable. Their raw items are in
   the run artifacts for recall analysis.
+
+## Language parity pass
+
+All three runs were enriched in place after selection: 10/10 items enriched,
+Chinese titles and background sections generated, no re-fetch and no re-score.
+The summaries in `results/horizon-summary-r*.md` are the Chinese versions. Some
+`web_search` calls timed out; those sections fall back to source-backed
+background rather than failing the item.
 
 ## What is not measured yet
 

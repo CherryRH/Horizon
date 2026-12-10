@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "operation": "enrich_items",
+  "data": {
+    "run_id": "run-20261210T100345Z-7e40e420",
+    "status": "success",
+    "enriched": 10,
+    "failed": 0,
+    "failed_ids": [],
+    "citation_count": 0,
+    "artifact": "/home/crh/Projects/Horizon/experiments/ai-weekly/runs/run-20261210T100345Z-7e40e420/enriched_items.json",
+    "meta": {
+      "run_id": "run-20261210T100345Z-7e40e420",
+      "created_at": "2026-12-10T10:03:45.429648+00:00",
+      "horizon_path": "/home/crh/Projects/Horizon",
+      "config_path": "/home/crh/Projects/Horizon/experiments/ai-weekly/config.json",
+      "hours": 168,
+      "since": "2026-12-03T10:03:45.430215+00:00",
+      "source_selection": [
+        "rss"
+      ],
+      "unknown_sources": [],
+      "raw_count_before_merge": 103,
+      "raw_count": 103,
+      "fetch_status": "success",
+      "fetch_report": {
+        "status": "success",
+        "attempted": 1,
+        "successful": 1,
+        "empty": 0,
+        "failed": 0,
+        "partial_failure": 0,
+        "item_count": 103,
+        "sources": [
+          {
+            "source": "RSS Feeds",
+            "status": "success",
+            "item_count": 103
+          }
+        ]
+      },
+      "updated_at": "2026-12-10T13:04:29.058048+00:00",
+      "scored_count": 103,
+      "selected_count": 32,
+      "filtered_count": 10,
+      "filter_threshold_override": null,
+      "topic_dedup_enabled": true,
+      "topic_dedup_removed": 3,
+      "reanalysis_filtered_count": 0,
+      "balanced_digest_enabled": true,
+      "balanced_digest_group_counts": {
+        "ai-tools": 2,
+        "ai-news": 8
+      },
+      "balanced_digest_removed": 19,
+      "enrichment_status": "success",
+      "enriched_count": 10,
+      "enrichment_failed_count": 0,
+      "enrichment_failed_ids": [],
+      "citation_count": 0
+    }
+  }
+}

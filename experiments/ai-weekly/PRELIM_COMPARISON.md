@@ -1,8 +1,9 @@
 # Preliminary comparison: ChatGPT r1 vs Horizon (3 runs)
 
-Status: **pilot only**. One ChatGPT run, Horizon with `enrich:false`, and no
-filled `chat_runs.csv` metadata yet. Treat this as a directional result, not a
-final benchmark.
+Status: **pilot only**. One ChatGPT run, no filled `chat_runs.csv` metadata yet.
+Horizon selection ran with `enrich:false`; a language-parity pass then enriched
+the same selected items and generated Chinese summaries. Treat this as a
+directional result, not a final benchmark.
 
 ## Inputs
 
@@ -24,9 +25,10 @@ ChatGPT followed the requested format well:
 - explicit notes about vendor-reported numbers and window boundaries
 
 Horizon also produced 10 items per run, but with a different shape: item title,
-a short analysis, source/time, score, and run artifacts. The final runs used
-`enrich:false`, so Horizon has no enrichment/background sections; that is a
-deliberate variable-control choice, not a content failure.
+a short analysis, source/time, score, and run artifacts. The selection pass used
+`enrich:false`; after selection, a language-parity pass enriched the same items
+and generated Chinese titles and background sections. The comparison below uses
+the final Chinese Horizon summaries; the selected item sets are unchanged.
 
 ## What overlaps
 
@@ -117,7 +119,8 @@ But it is **not** a controlled "same source access" experiment:
 - ChatGPT's model/version and search state are not yet recorded in
   `chat_runs.csv`
 - one ChatGPT run vs three Horizon runs
-- Horizon runs had enrichment disabled
+- Horizon selection used `enrich:false`; enrichment was added afterward only for
+  language parity, not for item selection
 - ChatGPT may synthesize from pages it does not cite exactly
 
 So the honest claim is:

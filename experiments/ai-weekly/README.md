@@ -67,6 +67,24 @@ for i in 1 2 3; do
 done
 ```
 
+### Language parity pass
+
+The initial selection runs used `enrich:false` to keep the comparison focused on
+collection/scoring/selection. After the winning items were fixed, the same three
+runs were enriched in place (no re-fetch, no re-score) to generate `zh` artifacts
+and Chinese summaries. The selected item sets are unchanged.
+
+```bash
+for rid in <run-id-1> <run-id-2> <run-id-3>; do
+  uv run python skills/horizon/scripts/horizon_ops.py enrich_items \
+    --params "{\"run_id\":\"$rid\",\"config_path\":\"experiments/ai-weekly/config.json\"}" \
+    --runs-root experiments/ai-weekly/runs --horizon-path /home/crh/Projects/Horizon
+  uv run python skills/horizon/scripts/horizon_ops.py generate_summary \
+    --params "{\"run_id\":\"$rid\",\"language\":\"zh\",\"source_stage\":\"enriched\",\"config_path\":\"experiments/ai-weekly/config.json\"}" \
+    --runs-root experiments/ai-weekly/runs --horizon-path /home/crh/Projects/Horizon
+done
+```
+
 Artifacts:
 
 - `runs/<run_id>/` — raw/scored/filtered/enriched items, meta, summary
